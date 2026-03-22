@@ -1,0 +1,12 @@
+# macOS
+.DS_Store
+
+# Maven / Java
+target/
+*.class
+
+# IDE
+.idea/
+.project
+.classpath
+.settings/
